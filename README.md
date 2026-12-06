@@ -3,7 +3,7 @@
 静的HTMLサイト。GitHub Pagesで公開する。
 
 ## 公開手順（初回）
-1. このフォルダの中身をすべてリポジトリのルートにアップロードする
+1. このフォルダの中身をすべてリポジトリのルートにアップロードする（`.nojekyll` はWebアップロードだと「This file is hidden」エラーになるが、このサイトはプレーンなHTML/CSSのみで Jekyll の影響を受けないため、飛ばしてよい）
 2. Settings → Pages → Source: Deploy from a branch / Branch: main, /(root) → Save
 3. Custom domain に `ace.haremind.network` を設定する
 4. DNS側でホスト `ace` のCNAMEを `<ユーザー名>.github.io` に向ける（MXレコードには触らない）
