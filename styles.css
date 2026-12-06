@@ -85,9 +85,9 @@ ol.flow p{margin:0;font-size:14.5px;color:#43525B}
 .checklist label{display:flex;align-items:center;gap:14px;padding:16px 20px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .checklist input[type="checkbox"]{appearance:none;-webkit-appearance:none;width:26px;height:26px;flex:none;margin:0;
   border:2px solid var(--green);border-radius:7px;background:#fff;position:relative;cursor:pointer;transition:background .15s,border-color .15s}
-.checklist input[type="checkbox"]:checked{background:linear-gradient(135deg,var(--teal),var(--navy));border-color:transparent}
-.checklist input[type="checkbox"]:checked::after{content:"";position:absolute;left:8px;top:4px;width:7px;height:12px;
-  border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.checklist input[type="checkbox"]:checked{border-color:transparent;background-color:var(--green);
+  background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.8l5 5L19.5 6.8' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),linear-gradient(135deg,var(--teal),var(--navy));
+  background-size:17px 17px,cover;background-position:center;background-repeat:no-repeat}
 .checklist input[type="checkbox"]:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .checklist li:has(input[type="checkbox"]:checked){border-color:var(--teal);background:#eef7f2}
 .answer{background:var(--tint);border-radius:var(--radius);padding:26px 28px;max-width:760px;margin:26px auto 0;text-align:center}
