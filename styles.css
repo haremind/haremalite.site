@@ -131,6 +131,15 @@ footer.site nav a{text-decoration:none;opacity:.9}
 @media (max-width:640px){
   .hero h1{font-size:26px}
   nav.main{display:none}
+  .header-in{justify-content:center}
+  .logo{text-align:center}
+  .logo small{text-align:center}
   .access dl{grid-template-columns:1fr}
   .form-card{padding:24px 18px}
 }
+
+/* social buttons */
+.social-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.social-btn{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid #D8E2DC;border-radius:999px;padding:8px 18px 8px 11px;color:var(--ink);text-decoration:none;font-family:var(--sans);font-size:14px;font-weight:600;box-shadow:0 1px 4px rgba(10,51,88,.07)}
+.social-btn svg{width:26px;height:26px;flex:none}
+footer.site .social-row{margin-top:24px}
