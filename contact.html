@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜ACEケアセンター ハレマライト（相模原・東林間）</title>
+<meta name="description" content="ACEケアセンター ハレマライトへのお問い合わせページです。現在は紹介制にてご利用を受け付けています。ご不明な場合は、まずはこちらのフォームよりご相談ください。">
+<link rel="canonical" href="https://ace.haremind.network/contact.html">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site"><div class="wrap header-in">
+  <a class="logo" href="index.html"><span>ACEケアセンター ハレマライト<small>就労移行支援｜相模原市・東林間</small></span></a>
+  <nav class="main">
+    <a href="aces.html">ACEsとは</a><a href="program.html">サポート・プログラム</a><a href="flow.html">ご利用までの流れ</a>
+    <a href="contact.html" class="current">お問い合わせ</a>
+  </nav>
+</div></header>
+
+<div class="page-head"><div class="wrap">
+  <h1>お問い合わせ</h1>
+  <p>内容を確認のうえ、3営業日以内にご連絡いたします。お急ぎの場合は、公式LINEからもご連絡いただけます。</p>
+</div></div>
+
+<section class="block" style="padding-top:28px"><div class="wrap">
+  <div class="notice">
+    <h3>ご利用は紹介制です</h3>
+    <p>当センターでは、皆さまにより安心してご利用いただけるよう、現在は紹介制にてご利用を受け付けています。かかりつけの医療機関・相談支援機関・自治体の相談窓口などを通じてご紹介いただける方は、担当者の方からご連絡ください。紹介元についてご不明な場合は、まずはこちらのフォームよりご相談ください。</p>
+  </div>
+
+  <!-- 送信先は Formspree（フォームID: xdezodaq、法人代表アドレス宛）。送信は下部のスクリプトで画面遷移なしに行い、成功したら thanks.html へ移動する。 -->
+  <form class="form-card" name="contact" method="POST" action="https://formspree.io/f/xdezodaq">
+    <input type="hidden" name="_subject" value="【ハレマライト】サイトからのお問い合わせ">
+    <p hidden><label>この欄は入力しないでください <input name="_gotcha"></label></p>
+
+    <div class="field">
+      <label for="name">お名前<span class="req">必須</span></label>
+      <input id="name" name="name" type="text" autocomplete="name" required placeholder="例：山田 花子">
+    </div>
+    <div class="field">
+      <label for="email">メールアドレス<span class="req">必須</span></label>
+      <input id="email" name="email" type="email" autocomplete="email" required placeholder="例：example@example.jp">
+    </div>
+    <div class="field">
+      <label for="tel">電話番号<span class="opt">任意</span></label>
+      <input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="例：090-0000-0000">
+    </div>
+    <div class="field">
+      <label for="type">お問い合わせの種類<span class="req">必須</span></label>
+      <select id="type" name="type" required>
+        <option value="">選択してください</option>
+        <option>利用についての相談</option>
+        <option>見学・体験の希望</option>
+        <option>支援機関・医療機関からの紹介</option>
+        <option>取材・連携について</option>
+        <option>その他</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+      <textarea id="message" name="message" required placeholder="ご相談内容をご記入ください。診断名や受給者証の有無など、詳しい個人情報は、担当者からのご連絡後にお伝えいただいても大丈夫です。"></textarea>
+    </div>
+    <div class="field check">
+      <input id="agree" type="checkbox" required>
+      <label for="agree" style="font-weight:400">プライバシーポリシーを確認し、個人情報の取り扱いに同意します</label>
+    </div>
+    <p class="form-note">営業時間：平日 10:00〜16:00（休業日：土日祝日、夏季 8月11日〜14日、年末年始 12月29日〜1月3日）。内容によっては、ご返信までにお時間をいただく場合がございます。</p>
+    <div class="submit-row"><button class="btn" type="submit">この内容で送信する</button></div>
+  </form>
+
+  <div class="panel" style="max-width:720px;margin:26px auto 0">
+    <h3>ご利用希望の方へ</h3>
+    <p>ご利用のご希望（受給者証の有無などをお伺いするフォーム）は、専用の利用希望フォーム（Microsoft Forms）から受け付けています。まずは上記のお問い合わせ、または紹介元の機関を通じてご連絡ください。</p>
+  </div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><strong>ACEケアセンター ハレマライト</strong><br>
+    〒252-0311 神奈川県相模原市南区東林間5-4-9 希和マノアール4階<br>
+    運営：一般社団法人ハレマイント</div>
+    <nav>
+      <a href="aces.html">ACEsとは</a><a href="program.html">サポート・プログラム</a><a href="flow.html">ご利用までの流れ</a>
+      <a href="contact.html">お問い合わせ</a><a href="#">法人概要</a><a href="#">プライバシーポリシー</a><a href="#">ご寄付のお願い</a>
+    </nav>
+  </div>
+  <p class="copyright">© 一般社団法人ハレマイント</p>
+</div></footer>
+<script>
+document.querySelector('form[name="contact"]').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target;
+  try {
+    const res = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } });
+    if (res.ok) { location.href = 'thanks.html'; }
+    else { alert('送信に失敗しました。お手数ですが、公式LINEまたはお電話（042-861-2856）でご連絡ください。'); }
+  } catch (err) {
+    alert('送信に失敗しました。お手数ですが、公式LINEまたはお電話（042-861-2856）でご連絡ください。');
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# ACEケアセンター ハレマライト robots.txt
+# 検索エンジン・AIクローラーを含め、すべてのクローラーの巡回を許可します。
+
+User-agent: *
+Allow: /
+
+# AIクローラー（明示的に許可）
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://ace.haremind.network/sitemap.xml
