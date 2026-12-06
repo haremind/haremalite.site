@@ -1,10 +1,10 @@
 :root{
   /* ロゴのグラデーション（ティールグリーン→深緑→濃紺）を正とする */
-  --teal:#0B7A64; --green:#00664D; --navy:#0C4A6E; --navy-deep:#0A3358;
-  --grad:linear-gradient(120deg,#0B7A64 0%,#00664D 42%,#0C4A6E 78%,#0A3358 100%);
-  --grad-dark:linear-gradient(120deg,#065C4B 0%,#00573F 45%,#0A3358 100%);
-  --bg:#FAFCFB; --surface:#FFFFFF; --ink:#22313A; --muted:#5E6E76;
-  --tint:#EAF3F0; --tint-blue:#EBF1F5; --line:#D9E4E0; --accent:#00664D;
+  --teal:#12819C; --green:#0B5F7C; --navy:#1B4F82; --navy-deep:#143A5E;
+  --grad:linear-gradient(120deg,#1F62A2 0%,#166B96 38%,#12819C 72%,#0C6B87 100%);
+  --grad-dark:linear-gradient(120deg,#1A4E7E 0%,#123E5C 45%,#0C3049 100%);
+  --bg:#F9FBFC; --surface:#FFFFFF; --ink:#22313A; --muted:#5E6E76;
+  --tint:#E9F2F6; --tint-blue:#EBF1F5; --line:#D7E3E8; --accent:#0B5F7C;
   --radius:14px;
   --serif:"Noto Serif JP","Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","MS PMincho",serif;
   --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
@@ -89,7 +89,7 @@ ol.flow p{margin:0;font-size:14.5px;color:#43525B}
   background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.8l5 5L19.5 6.8' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),linear-gradient(135deg,var(--teal),var(--navy));
   background-size:17px 17px,cover;background-position:center;background-repeat:no-repeat}
 .checklist input[type="checkbox"]:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.checklist li:has(input[type="checkbox"]:checked){border-color:var(--teal);background:#eef7f2}
+.checklist li:has(input[type="checkbox"]:checked){border-color:var(--teal);background:#EAF3F7}
 .answer{background:var(--tint);border-radius:var(--radius);padding:26px 28px;max-width:760px;margin:26px auto 0;text-align:center}
 .answer p{margin:0 0 16px}
 .answer p:last-child{margin-bottom:0}
@@ -124,8 +124,8 @@ ol.flow p{margin:0;font-size:14.5px;color:#43525B}
 .notice p{margin:0}
 
 /* footer */
-footer.site{margin-top:72px;background:var(--grad-dark);color:#EAF1EE;padding:44px 0 30px}
-footer.site a{color:#EAF1EE}
+footer.site{margin-top:72px;background:var(--grad-dark);color:#E8F1F4;padding:44px 0 30px}
+footer.site a{color:#E8F1F4}
 footer.site .cols{display:flex;gap:36px;flex-wrap:wrap;justify-content:space-between}
 footer.site nav{display:flex;flex-direction:column;gap:6px;font-size:14px}
 footer.site nav a{text-decoration:none;opacity:.9}
