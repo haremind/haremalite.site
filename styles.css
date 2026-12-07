@@ -1,8 +1,8 @@
 :root{
   /* ロゴのグラデーション（ティールグリーン→深緑→濃紺）を正とする */
   --teal:#12819C; --green:#0B5F7C; --navy:#1B4F82; --navy-deep:#143A5E;
-  --grad:linear-gradient(120deg,#1F62A2 0%,#166B96 38%,#12819C 72%,#0C6B87 100%);
-  --grad-dark:linear-gradient(120deg,#1A4E7E 0%,#123E5C 45%,#0C3049 100%);
+  --grad:linear-gradient(135deg,#0A456D 0%,#0C5570 38%,#0D6374 62%,#0F7A7C 82%,#138D8E 100%);
+  --grad-dark:linear-gradient(135deg,#07314E 0%,#0A4258 45%,#0B5560 75%,#0E6B6C 100%);
   --bg:#F9FBFC; --surface:#FFFFFF; --ink:#22313A; --muted:#5E6E76;
   --tint:#E9F2F6; --tint-blue:#EBF1F5; --line:#D7E3E8; --accent:#0B5F7C;
   --radius:14px;
